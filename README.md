@@ -108,7 +108,7 @@ val user = ReaderDIApp.runInDevelopment(userOperation)
 
 ## 依存関係
 
-- Scala 3.3.1
+- Scala 3.3.6
 - Cats Core & Cats Effect (関数型プログラミング)
 - ScalaTest (テスト)
 - ScalaMock (モック)
